@@ -1,10 +1,11 @@
 {
-  "version": "1.8.3",
-  "tag": "v1.8.3",
-  "date": "2026-11-22",
-  "notes": "v1.8.3: Correcao critica no parser de velocidade e filtragem de picos anomalos de contador SNMP na varredura 24h.",
+  "version": "1.8.4",
+  "tag": "v1.8.4",
+  "date": "2026-12-01",
+  "notes": "v1.8.4: Evidencia visual DOWN + ISP/Designacao no grafico de ping, seletor de janela (1h a 24h) na Saturacao e recolher/expandir por filial na lista LAN.",
   "items": [
-    "Correcao de Picos Irreais no Parser de Trafego: Eliminada a conversao erronea de canais de Volume/Pacotes em Bytes/s; valores em Volume agora sao convertidos usando a janela real do sensor/historico.",
-    "Filtro Anti Counter-Wrap em Picos 24h: Descarte automatico de leituras isoladas impossiveis (>10x banda ou salto isolado de reset SNMP >2.5x banda com baixa cobertura)."
+    "Evidencia Visual no Grafico de Ping: Barra com Site, ISP, Designacao e IP na area do grafico e tag DOWN sobre trechos com 100% de perda de pacotes.",
+    "Seletor de Janela de Tempo na Saturacao: Periodos 1h, 3h, 6h, 12h e 24h com cache independente por intervalo e abertura direta no grafico.",
+    "Recolher/Expandir Filiais na Lista LAN: Colapso individual por filial e botoes Expandir todos / Recolher todos na barra superior."
   ]
 }
