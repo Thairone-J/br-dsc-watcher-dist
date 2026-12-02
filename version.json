@@ -1,10 +1,10 @@
 {
-  "version": "1.8.41",
-  "tag": "v1.8.41",
+  "version": "1.8.42",
+  "tag": "v1.8.42",
   "date": "2026-12-01",
-  "notes": "v1.8.41: Evidencia visual DOWN + ISP/Designacao limpa no grafico de ping, seletor de janela (1h a 24h) na Saturacao e recolher/expandir por filial na lista LAN.",
+  "notes": "v1.8.42: Evidencia visual limpa com Site/ISP/Designacao e indicador discreto DOWN no grafico, seletor de janela (1h a 24h) na Saturacao e recolher/expandir por filial na lista LAN.",
   "items": [
-    "Evidencia Visual no Grafico de Ping: Barra direta com Site, ISP e Designacao na area do grafico e tag DOWN sobre trechos com 100% de perda de pacotes.",
+    "Evidencia Visual no Grafico de Ping: Barra direta com Site, ISP e Designacao acima do grafico com destaque e indicador discreto DOWN em trechos com 100% de perda.",
     "Seletor de Janela de Tempo na Saturacao: Periodos 1h, 3h, 6h, 12h e 24h com cache independente por intervalo e abertura direta no grafico.",
     "Recolher/Expandir Filiais na Lista LAN: Colapso individual por filial e botoes Expandir todos / Recolher todos na barra superior."
   ]
