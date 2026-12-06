@@ -1,13 +1,13 @@
 {
-  "version": "1.9.0",
-  "tag": "v1.9.0",
+  "version": "1.9.1",
+  "tag": "v1.9.1",
   "date": "2026-12-06",
-  "notes": "v1.9.0: Comparativo de Links no Inspector, Detector de Flapping e Desvio de Rota, ISP Scorecard na aba WAN, Backup Standby/vManage na Topologia Iron e lista LAN recolhida por padrao.",
+  "notes": "v1.9.1: O que ha de novo agrupado por versao com tags FEATURE/FIX, seletor PT/EN no e-mail para ISP, tag UP/DOWN em tempo real na barra de evidencia do grafico, correcao de alinhamento do seletor de comparacao e destaque nas novidades v1.9.",
   "items": [
-    "Grafico Comparativo Sincronizado no Inspector: Compare 2 links da filial na mesma linha do tempo com crosshair sincronizado.",
-    "Detector de Flapping e Anomalia de Latencia (Desvio de Rota): Alertas proativos para microquedas recorrentes e saltos sustentados de latencia.",
-    "Scorecard de Operadoras (ISP) + Barra Responsiva: Visao consolidada de saude por ISP dentro da aba WAN sem sobrecarregar a barra de navegacao.",
-    "Topologia Iron Backup Standby e Alerta vManage: Status STANDBY neutro para DIA 2 em espera e aviso para validacao no Cisco vManage se o failover nao assumir.",
-    "Lista LAN Recolhida por Padrao: Grupos de filiais iniciam colapsados com expansao sob demanda."
+    "O que ha de novo agrupado por versao (v1.9.x): Ultimas 5 versoes principais com todos os patches e badges FEATURE/FIX.",
+    "E-mail para ISP em Portugues ou Ingles (PT / EN): Seletor de idioma no modal de e-mail para operadoras internacionais.",
+    "Tag UP/DOWN baseada no status atual: Indicador UP verde ou DOWN vermelho ao vivo sem falso positivo em historicos 24h/7d.",
+    "Fix no seletor de Comparar Links: Corrigido alinhamento vertical e espacamento interno do dropdown comparativo.",
+    "Destaque arco-iris nos recursos v1.9: Movido do card de Saturacao para Operadoras (ISP) e Comparar Links."
   ]
 }
