@@ -1,9 +1,9 @@
 {
-  "version": "1.9.22",
-  "tag": "v1.9.22",
+  "version": "1.9.23",
+  "tag": "v1.9.23",
   "date": "2026-12-06",
-  "notes": "v1.9.22: Destaque arco-iris nos dois cards principais de features da versao 1.9 no O que ha de novo.",
+  "notes": "v1.9.23: Ajuste no destaque arco-iris dos cards do O que ha de novo mantendo apenas as bordas.",
   "items": [
-    "Destaque visual nos cards das novidades v1.9: Borda arco-iris animada nos cards de Grafico Comparativo e Scorecard de Operadoras (ISP) dentro do O que ha de novo."
+    "Ajuste no destaque arco-iris dos cards de novidades: Removido o brilho interno, mantendo apenas a borda animada."
   ]
 }
