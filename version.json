@@ -1,9 +1,9 @@
 {
-  "version": "1.9.23",
-  "tag": "v1.9.23",
-  "date": "2026-12-06",
-  "notes": "v1.9.23: Ajuste no destaque arco-iris dos cards do O que ha de novo mantendo apenas as bordas.",
+  "version": "1.9.24",
+  "tag": "v1.9.24",
+  "date": "2026-12-07",
+  "notes": "v1.9.24: Sincronizacao global somente leitura da lista de novidades via canal OTA.",
   "items": [
-    "Ajuste no destaque arco-iris dos cards de novidades: Removido o brilho interno, mantendo apenas a borda animada."
+    "Sincronizacao global da lista de novidades via canal OTA: O modal O que ha de novo sincroniza automaticamente a curadoria global publicada no canal OTA sem expor escrita no cliente."
   ]
 }
