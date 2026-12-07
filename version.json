@@ -1,9 +1,9 @@
 {
-  "version": "1.9.21",
-  "tag": "v1.9.21",
+  "version": "1.9.22",
+  "tag": "v1.9.22",
   "date": "2026-12-06",
-  "notes": "v1.9.21: Selecao granular por Feature, Fix, patch ou versao no gerenciador ADM do O que ha de novo.",
+  "notes": "v1.9.22: Destaque arco-iris nos dois cards principais de features da versao 1.9 no O que ha de novo.",
   "items": [
-    "Selecao granular por Feature e Fix no gerenciador ADM: Marque ou desmarque individualmente cada Feature, Fix, patch ou versao na lista de novidades."
+    "Destaque visual nos cards das novidades v1.9: Borda arco-iris animada nos cards de Grafico Comparativo e Scorecard de Operadoras (ISP) dentro do O que ha de novo."
   ]
 }
