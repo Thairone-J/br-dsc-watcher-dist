@@ -1,11 +1,9 @@
 {
-  "version": "1.9.2",
-  "tag": "v1.9.2",
+  "version": "1.9.21",
+  "tag": "v1.9.21",
   "date": "2026-12-06",
-  "notes": "v1.9.2: Acordeao sob demanda no O que ha de novo (Versao 1.9 a 1.5), ordenacao FEATURE antes de FIX, gerenciador de patches ADM e destaque continuo por ate 5 sessoes em Operadoras (ISP) e Comparar Links.",
+  "notes": "v1.9.21: Selecao granular por Feature, Fix, patch ou versao no gerenciador ADM do O que ha de novo.",
   "items": [
-    "O que ha de novo com acordeao sob demanda e ordenacao FEATURE -> FIX: Versao atual aberta, anteriores recolhidas e carregamento ao expandir.",
-    "Gerenciador ADM de patches no O que ha de novo: Modal exclusivo do modo ADM para selecionar ou ocultar versoes e patches.",
-    "Destaque continuo por ate 5 exibicoes nas novidades v1.9: Operadoras (ISP) e Comparar Links permanecem destacados ate o clique em ate 5 sessoes."
+    "Selecao granular por Feature e Fix no gerenciador ADM: Marque ou desmarque individualmente cada Feature, Fix, patch ou versao na lista de novidades."
   ]
 }
