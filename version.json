@@ -1,9 +1,11 @@
 {
-  "version": "1.9.24",
-  "tag": "v1.9.24",
-  "date": "2026-12-07",
-  "notes": "v1.9.24: Sincronizacao global somente leitura da lista de novidades via canal OTA.",
+  "version": "1.10.0",
+  "tag": "v1.10.0",
+  "date": "2026-12-10",
+  "notes": "v1.10.0: Cooper Premium Status Report (Teams) com negrito e edicao direta, carregamento automatico na aba Saturacao com botao Atualizar e simplificacao dos chips da aba WAN.",
   "items": [
-    "Sincronizacao global da lista de novidades via canal OTA: O modal O que ha de novo sincroniza automaticamente a curadoria global publicada no canal OTA sem expor escrita no cliente."
+    "Cooper Premium Status Report (Teams): Botao Report Teams exclusivo para sites Cooper Premium com link DOWN e copia com negrito para Microsoft Teams.",
+    "Carregamento automatico em Saturacao: Abertura da aba e troca de janela (1h-24h) disparam coleta automatica com barra de progresso; botao renomeado para Atualizar.",
+    "Fix nos filtros WAN: Removidos os chips Sem ISP e Operacionais."
   ]
 }
