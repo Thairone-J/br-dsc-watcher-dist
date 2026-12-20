@@ -1,11 +1,10 @@
 {
-  "version": "1.12.1",
-  "tag": "v1.12.1",
+  "version": "1.12.2",
+  "tag": "v1.12.2",
   "date": "2026-12-20",
-  "notes": "v1.12.1: painel flutuante de Tarefas em Segundo Plano no canto inferior direito com bloqueio de requisicoes duplicadas, fluxograma vertical descendente animado do Algoritmo do Watcher (User -> Watcher -> PRTG -> Watcher -> User) e paginacao progressiva no historico de eventos do modal da filial em Relatorios.",
+  "notes": "v1.12.2: linha do tempo unica (1 a 5) com controle de Pausar/Continuar por icone nativo e diagrama objetivo do ciclo Watcher -> PRTG -> Parser -> Algoritmo -> Interface com exemplos genericos (SITE_A, ISP_1, ISP_2).",
   "items": [
-    "Painel de Tarefas em Segundo Plano no canto inferior direito para acompanhar Relatorios e Saturacao entre abas sem reiniciar requisicoes em andamento.",
-    "Fluxograma vertical descendente animado no menu '?' ilustrando o trajeto completo User -> Watcher -> PRTG -> Algoritmo do Watcher -> User com exemplo real.",
-    "Paginacao progressiva de 20 eventos iniciais no historico do modal da filial em Relatorios com carga sob demanda para evitar travamentos."
+    "Unica linha do tempo continua (1 a 5) no guia de Regras de Negocio com botoes claros de Pausar/Continuar e Reiniciar.",
+    "Fluxograma vertical objetivo do ciclo Watcher -> PRTG -> Parser -> Algoritmo -> Interface usando identificadores genericos (SITE_A, SDWAN_1, ISP_1, ISP_2, SW_1)."
   ]
 }
