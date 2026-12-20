@@ -1,11 +1,11 @@
 {
-  "version": "1.10.0",
-  "tag": "v1.10.0",
-  "date": "2026-12-10",
-  "notes": "v1.10.0: Cooper Premium Status Report (Teams) com negrito e edicao direta, carregamento automatico na aba Saturacao com botao Atualizar e simplificacao dos chips da aba WAN.",
+  "version": "1.11.0",
+  "tag": "v1.11.0",
+  "date": "2026-12-20",
+  "notes": "Watcher 2.0 Preview (v1.11.0): Nova abertura com logo Olho Watcher, cards KPI compactos, Network Status Report geral para WAN DOWN, Relatorios unificados com cobertura real PRTG, WAN Lista agrupada por operacao, enfeite de Natal no cabecalho, cobertura completa de idiomas (PT/EN/ES) e interface polida sem avisos tecnicos internos.",
   "items": [
-    "Cooper Premium Status Report (Teams): Botao Report Teams exclusivo para sites Cooper Premium com link DOWN e copia com negrito para Microsoft Teams.",
-    "Carregamento automatico em Saturacao: Abertura da aba e troca de janela (1h-24h) disparam coleta automatica com barra de progresso; botao renomeado para Atualizar.",
-    "Fix nos filtros WAN: Removidos os chips Sem ISP e Operacionais."
+    "Watcher 2.0 Preview: Novo logo Olho em abertura vermelho-amarelo-verde, KPIs executivos compactos e remocao de avisos tecnicos internos e selos Beta.",
+    "Network Status Report (Teams), WAN Lista agrupada por operacao, guia interativo (?) em Flapping e Relatorios unificados com cobertura dinamica do PRTG.",
+    "Enfeite natalino no cabecalho com chave ON/OFF e traducao completa PT / EN / ES."
   ]
 }
