@@ -1,11 +1,11 @@
 {
-  "version": "1.11.1",
-  "tag": "v1.11.1",
+  "version": "1.11.2",
+  "tag": "v1.11.2",
   "date": "2026-12-20",
-  "notes": "v1.11.1: KPIs executivos com visual sobrio e rotulos Link Degradado/Link Saturado, botoes de acao padronizados, enfeite natalino no topo da tela, abertura com +1,5s no novo logo Olho, paginacao progressiva em Saturacao e Relatorios, scrollbars estilizadas e modos Lista/Cards tambem em LAN.",
+  "notes": "v1.11.2: abertura sincronizada com o retorno real da API PRTG e emblema Olho 100% flat sem cabecalho redundante, remocao do efeito de glow nos KPIs principais, barra de progresso unificada em Relatorios, correcao da largura na lista de operacoes em Relatorios e aviso de reporte posicionado no topo de Saturacao.",
   "items": [
-    "KPIs principais renovados (Site Down, ISP Down, Link Degradado, Link Saturado), padronizacao visual dos botoes de acao e alternancia Lista/Cards na aba LAN.",
-    "Paginacao progressiva em Saturacao e Relatorios, titulo Operacoes com Ocorrencias Recorrentes e barras de rolagem estilizadas.",
-    "Enfeite natalino no topo absoluto, +1,5s na abertura do logo Olho ate o verde e guia '?' de Flapping restrito ao Inspector."
+    "Tela de abertura sincronizada com o primeiro retorno da API PRTG e emblema Olho 100% flat com transicao Vermelho -> Amarelo -> Verde.",
+    "Remocao do brilho (glow) atras dos numeros nos cards principais de KPI para visual mais limpo e sobrio.",
+    "Correcao da largura da lista em Relatorios (Operacoes com Ocorrencias Recorrentes), carregamento padronizado com Saturacao e aviso de reporte movido para o topo de Saturacao."
   ]
 }
