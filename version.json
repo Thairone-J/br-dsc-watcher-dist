@@ -1,10 +1,11 @@
 {
-  "version": "1.12.2",
-  "tag": "v1.12.2",
+  "version": "2.0.0",
+  "tag": "v2.0.0",
   "date": "2026-12-20",
-  "notes": "v1.12.2: linha do tempo unica (1 a 5) com controle de Pausar/Continuar por icone nativo e diagrama objetivo do ciclo Watcher -> PRTG -> Parser -> Algoritmo -> Interface com exemplos genericos (SITE_A, ISP_1, ISP_2).",
+  "notes": "v2.0.0: major release executiva consolidando nova identidade de abertura (Olho), KPIs renovados, guia visual de Regras de Negocio (timeline unica), Relatorios com progresso real, tarefas em segundo plano, Network Status Report Teams para WAN, cobertura PT/EN/ES e historico O que ha de novo compacto.",
   "items": [
-    "Unica linha do tempo continua (1 a 5) no guia de Regras de Negocio com botoes claros de Pausar/Continuar e Reiniciar.",
-    "Fluxograma vertical objetivo do ciclo Watcher -> PRTG -> Parser -> Algoritmo -> Interface usando identificadores genericos (SITE_A, SDWAN_1, ISP_1, ISP_2, SW_1)."
+    "Abertura sincronizada com a API PRTG com logo Olho 100% flat, KPIs executivos sobrios e barra de ferramentas padronizada.",
+    "Guia visual interativo de Regras de Negocio com linha do tempo unica (1 a 5), fluxograma objetivo Watcher -> PRTG -> Parser -> Algoritmo -> Interface e painel de tarefas em segundo plano.",
+    "Relatorios unificados com progresso real, paginacao progressiva, Network Status Report (Teams) geral para WAN, cobertura integral PT/EN/ES e novo historico O que ha de novo executivo."
   ]
 }
