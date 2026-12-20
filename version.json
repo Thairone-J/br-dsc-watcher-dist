@@ -1,11 +1,11 @@
 {
-  "version": "1.11.0",
-  "tag": "v1.11.0",
+  "version": "1.11.1",
+  "tag": "v1.11.1",
   "date": "2026-12-20",
-  "notes": "Watcher 2.0 Preview (v1.11.0): Nova abertura com logo Olho Watcher, cards KPI compactos, Network Status Report geral para WAN DOWN, Relatorios unificados com cobertura real PRTG, WAN Lista agrupada por operacao, enfeite de Natal no cabecalho, cobertura completa de idiomas (PT/EN/ES) e interface polida sem avisos tecnicos internos.",
+  "notes": "v1.11.1: KPIs executivos com visual sobrio e rotulos Link Degradado/Link Saturado, botoes de acao padronizados, enfeite natalino no topo da tela, abertura com +1,5s no novo logo Olho, paginacao progressiva em Saturacao e Relatorios, scrollbars estilizadas e modos Lista/Cards tambem em LAN.",
   "items": [
-    "Watcher 2.0 Preview: Novo logo Olho em abertura vermelho-amarelo-verde, KPIs executivos compactos e remocao de avisos tecnicos internos e selos Beta.",
-    "Network Status Report (Teams), WAN Lista agrupada por operacao, guia interativo (?) em Flapping e Relatorios unificados com cobertura dinamica do PRTG.",
-    "Enfeite natalino no cabecalho com chave ON/OFF e traducao completa PT / EN / ES."
+    "KPIs principais renovados (Site Down, ISP Down, Link Degradado, Link Saturado), padronizacao visual dos botoes de acao e alternancia Lista/Cards na aba LAN.",
+    "Paginacao progressiva em Saturacao e Relatorios, titulo Operacoes com Ocorrencias Recorrentes e barras de rolagem estilizadas.",
+    "Enfeite natalino no topo absoluto, +1,5s na abertura do logo Olho ate o verde e guia '?' de Flapping restrito ao Inspector."
   ]
 }
