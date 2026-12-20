@@ -1,11 +1,11 @@
 {
-  "version": "1.11.2",
-  "tag": "v1.11.2",
+  "version": "1.12.0",
+  "tag": "v1.12.0",
   "date": "2026-12-20",
-  "notes": "v1.11.2: abertura sincronizada com o retorno real da API PRTG e emblema Olho 100% flat sem cabecalho redundante, remocao do efeito de glow nos KPIs principais, barra de progresso unificada em Relatorios, correcao da largura na lista de operacoes em Relatorios e aviso de reporte posicionado no topo de Saturacao.",
+  "notes": "v1.12.0: nova secao visual animada de Regras de Negocio e Arquitetura no menu '?', barra de comandos padronizada em todas as abas com ordem Cards/Lista unificada entre WAN e LAN, progresso real na consulta de Relatorios com aprofundamento sob demanda no modal da filial e responsividade aprimorada para telas menores.",
   "items": [
-    "Tela de abertura sincronizada com o primeiro retorno da API PRTG e emblema Olho 100% flat com transicao Vermelho -> Amarelo -> Verde.",
-    "Remocao do brilho (glow) atras dos numeros nos cards principais de KPI para visual mais limpo e sobrio.",
-    "Correcao da largura da lista em Relatorios (Operacoes com Ocorrencias Recorrentes), carregamento padronizado com Saturacao e aviso de reporte movido para o topo de Saturacao."
+    "Nova secao animada de Regras de Negocio e Arquitetura acessivel pelo '?' principal no cabecalho com linha do tempo progressiva e exemplo real (LATO-BR-DSC-B82).",
+    "Padronizacao visual das barras de funcoes e filtros em todas as secoes, alinhando a ordem Cards | Lista em WAN e LAN e aprimorando a responsividade em janelas reduzidas.",
+    "Progresso real pagina a pagina em Relatorios com botao de cancelar e aprofundamento sob demanda no detalhe da filial com acompanhamento real do PRTG."
   ]
 }
