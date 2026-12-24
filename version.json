@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0",
-  "tag": "v2.0.0",
-  "date": "2026-12-20",
-  "notes": "v2.0.0: major release executiva consolidando nova identidade de abertura (Olho), KPIs renovados, guia visual de Regras de Negocio (timeline unica), Relatorios com progresso real, tarefas em segundo plano, Network Status Report Teams para WAN, cobertura PT/EN/ES e historico O que ha de novo compacto.",
+  "version": "2.0.1",
+  "tag": "v2.0.1",
+  "date": "2026-12-24",
+  "notes": "v2.0.1: aba de Saturacao dentro do Inspector, seletor rapido com busca para gerenciar operacoes no Hypercare, setas de rolagem para o menu principal em telas menores, cards de alerta mais limpos sem bordas acesas, barras de filtros mais harmoniosas e avisos de Flapping diretos.",
   "items": [
-    "Abertura sincronizada com a API PRTG com logo Olho 100% flat, KPIs executivos sobrios e barra de ferramentas padronizada.",
-    "Guia visual interativo de Regras de Negocio com linha do tempo unica (1 a 5), fluxograma objetivo Watcher -> PRTG -> Parser -> Algoritmo -> Interface e painel de tarefas em segundo plano.",
-    "Relatorios unificados com progresso real, paginacao progressiva, Network Status Report (Teams) geral para WAN, cobertura integral PT/EN/ES e novo historico O que ha de novo executivo."
+    "Nova aba de Saturacao direto nos detalhes da filial (Inspector) com leitura ao vivo e consulta de picos por circuito.",
+    "Botao Gerenciar Operacoes no Hypercare com lista e busca rapida para marcar ou remover filiais com estrela.",
+    "Setas laterais automaticas no menu principal em janelas menores e cards do topo destacando ponto, icone e numero sem bordas coloridas."
   ]
 }
