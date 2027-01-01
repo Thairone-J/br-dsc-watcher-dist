@@ -1,11 +1,11 @@
 {
-  "version": "2.0.1",
-  "tag": "v2.0.1",
-  "date": "2026-12-24",
-  "notes": "v2.0.1: aba de Saturacao dentro do Inspector, seletor rapido com busca para gerenciar operacoes no Hypercare, setas de rolagem para o menu principal em telas menores, cards de alerta mais limpos sem bordas acesas, barras de filtros mais harmoniosas e avisos de Flapping diretos.",
+  "version": "2.0.2",
+  "tag": "v2.0.2",
+  "date": "2027-01-01",
+  "notes": "v2.0.2: ajustes visuais de temporada, melhorias de inicializacao e polimento geral do console operacional.",
   "items": [
-    "Nova aba de Saturacao direto nos detalhes da filial (Inspector) com leitura ao vivo e consulta de picos por circuito.",
-    "Botao Gerenciar Operacoes no Hypercare com lista e busca rapida para marcar ou remover filiais com estrela.",
-    "Setas laterais automaticas no menu principal em janelas menores e cards do topo destacando ponto, icone e numero sem bordas coloridas."
+    "Atualizacao visual de temporada aplicada na abertura do console operacional.",
+    "Cabecalho e barra superior simplificados com remocao de controles sazonais antigos.",
+    "Fluxo de inicializacao aprimorado preservando o historico de novidades da versao anterior."
   ]
 }
