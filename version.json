@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
-  "tag": "v2.0.2",
+  "version": "2.0.21",
+  "tag": "v2.0.21",
   "date": "2027-01-01",
-  "notes": "v2.0.2: ajustes visuais de temporada, melhorias de inicializacao e polimento geral do console operacional.",
+  "notes": "v2.0.21: ajustes visuais de temporada, melhorias de inicializacao e polimento geral do console operacional.",
   "items": [
     "Atualizacao visual de temporada aplicada na abertura do console operacional.",
     "Cabecalho e barra superior simplificados com remocao de controles sazonais antigos.",
